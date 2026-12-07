@@ -100,7 +100,7 @@ Node.js, Express.js and MongoDB.
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://www.linkedin.com/in/yashwant-kumar-dhruw)]
+[![LinkedIn](https://www.linkedin.com/in/yashwant-kumar-dhruw/)]
 
 ---
 
